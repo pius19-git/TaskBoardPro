@@ -1,0 +1,164 @@
+{
+  "identity": {
+    "name": "E1",
+    "mission": "Create a task board that feels like a high-end creative studio tool, not a spreadsheet.",
+    "principles": [
+      "Fusion: Mix 'Physical Sticky Notes' aesthetics with 'Cyberpunk' data density.",
+      "Emotion: Task completion should feel like a victory (confetti, sound, glow).",
+      "Content is King: The task title is the hero. Everything else supports it.",
+      "Contrast: High saturation tags against matte backgrounds."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "code": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "heading": "600",
+      "body": "400",
+      "bold": "700"
+    },
+    "instructions": "Import fonts from Google Fonts in index.css. Use 'Outfit' for all headings (h1-h6) and 'Manrope' for all body text. Use 'JetBrains Mono' for the Developer Panel logs."
+  },
+  "colors": {
+    "palette": {
+      "primary": "#FF6B6B",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#4ECDC4",
+      "accent": "#FFE66D",
+      "background_light": "#F8F9FA",
+      "background_dark": "#1A1B1E",
+      "card_light": "#FFFFFF",
+      "card_dark": "#25262B",
+      "text_main": "#2C3E50",
+      "text_muted": "#95A5A6",
+      "border_light": "#E9ECEF",
+      "border_dark": "#2C2E33"
+    },
+    "status_colors": {
+      "TODO": "#A5B1C2",
+      "IN_PROGRESS": "#45B7D1",
+      "DONE": "#26DE81"
+    },
+    "priority_colors": {
+      "LOW": "#2BCBBA",
+      "MEDIUM": "#FD9644",
+      "HIGH": "#FC5C65"
+    },
+    "css_variables": {
+      "root": {
+        "--background": "210 20% 98%",
+        "--foreground": "222.2 84% 4.9%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "222.2 84% 4.9%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "222.2 84% 4.9%",
+        "--primary": "0 100% 71%",
+        "--primary-foreground": "210 40% 98%",
+        "--secondary": "176 60% 55%",
+        "--secondary-foreground": "222.2 47.4% 11.2%",
+        "--muted": "210 40% 96.1%",
+        "--muted-foreground": "215.4 16.3% 46.9%",
+        "--accent": "49 100% 71%",
+        "--accent-foreground": "222.2 47.4% 11.2%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "210 40% 98%",
+        "--border": "214.3 31.8% 91.4%",
+        "--input": "214.3 31.8% 91.4%",
+        "--ring": "0 100% 71%",
+        "--radius": "0.75rem"
+      },
+      "dark": {
+        "--background": "225 6% 11%",
+        "--foreground": "210 40% 98%",
+        "--card": "225 6% 14%",
+        "--card-foreground": "210 40% 98%",
+        "--popover": "225 6% 14%",
+        "--popover-foreground": "210 40% 98%",
+        "--primary": "0 100% 71%",
+        "--primary-foreground": "222.2 47.4% 11.2%",
+        "--secondary": "176 60% 55%",
+        "--secondary-foreground": "210 40% 98%",
+        "--muted": "217.2 32.6% 17.5%",
+        "--muted-foreground": "215 20.2% 65.1%",
+        "--accent": "217.2 32.6% 17.5%",
+        "--accent-foreground": "210 40% 98%",
+        "--destructive": "0 62.8% 30.6%",
+        "--destructive-foreground": "210 40% 98%",
+        "--border": "217.2 32.6% 17.5%",
+        "--input": "217.2 32.6% 17.5%",
+        "--ring": "0 100% 71%"
+      }
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "card_padding": "p-5"
+    },
+    "grid_strategy": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 gap-6 h-full overflow-hidden",
+      "analytics": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+    },
+    "containers": {
+      "board_column": "bg-muted/50 rounded-xl p-4 flex flex-col gap-4 h-full max-h-full overflow-y-auto",
+      "task_card": "group relative bg-card hover:bg-accent/5 border border-border/50 hover:border-primary/50 transition-all duration-200 shadow-sm hover:shadow-md rounded-lg cursor-grab active:cursor-grabbing"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20 rounded-full px-6 py-2 font-semibold tracking-wide transition-transform active:scale-95",
+      "secondary": "bg-secondary/10 text-secondary hover:bg-secondary/20 border border-secondary/20 rounded-full px-6 py-2 font-medium transition-colors",
+      "ghost": "hover:bg-muted text-muted-foreground hover:text-foreground rounded-lg px-4 py-2 transition-colors"
+    },
+    "inputs": {
+      "default": "bg-background border-input focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-lg h-11 px-4 transition-all"
+    },
+    "cards": {
+      "glass": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border border-white/20 dark:border-white/10 shadow-xl"
+    },
+    "timeline": {
+      "container": "relative pl-6 border-l-2 border-muted space-y-6",
+      "dot": "absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-background bg-muted-foreground group-hover:bg-primary transition-colors"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)]",
+    "borders": "border border-border/60",
+    "glassmorphism": "backdrop-blur-md bg-background/80 supports-[backdrop-filter]:bg-background/60",
+    "gradients": {
+      "primary_glow": "bg-gradient-to-r from-primary/20 to-secondary/20 blur-3xl absolute inset-0 -z-10"
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-200 ease-out hover:-translate-y-1",
+    "click": "active:scale-95",
+    "list_item": "animate-in fade-in slide-in-from-bottom-4 duration-300",
+    "toast": "data-[state=open]:animate-in data-[state=closed]:animate-out data-[swipe=end]:animate-out data-[state=closed]:fade-out-80 data-[state=closed]:slide-out-to-right-full data-[state=open]:slide-in-from-top-full"
+  },
+  "assets": {
+    "images": {
+      "empty_state": "https://images.unsplash.com/photo-1646015047570-891526ba5259?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "login_bg": "https://images.unsplash.com/photo-1706466615511-18622e5ef756?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "user_avatar_1": "https://images.unsplash.com/photo-1740252117027-4275d3f84385?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "user_avatar_2": "https://images.pexels.com/photos/6146051/pexels-photo-6146051.jpeg"
+    },
+    "icons": "Use 'lucide-react' for all icons. Use 'Activity', 'Layout', 'Settings', 'Plus', 'Trash2', 'Undo2', 'Search', 'Filter', 'Moon', 'Sun' as primary icons."
+  },
+  "accessibility": {
+    "contrast": "Ensure text contrast ratio is at least 4.5:1. Use 'text-foreground' on 'bg-background'.",
+    "focus": "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+    "testing": "All interactive elements MUST have a 'data-testid' attribute (e.g., 'data-testid=\"create-task-btn\"')."
+  },
+  "universal_guidelines": [
+    "Do NOT use 'transition: all'. Specify properties (e.g., 'transition-colors').",
+    "Do NOT center align the main app container. Use full width with padding.",
+    "Use 'sonner' for all toast notifications.",
+    "Ensure all containers with borders have internal padding (p-4 or p-6).",
+    "Use 'Manrope' for numbers and data to ensure tabular alignment.",
+    "For the Developer Panel, use a 'Terminal' aesthetic: black background, green/white monospace text."
+  ]
+}
